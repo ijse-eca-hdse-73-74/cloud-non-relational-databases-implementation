@@ -71,7 +71,7 @@ cd cloud-non-relational-databases-implementation
 ./mvnw clean install
 ```
 
-**3. Configure database connection in `src/main/resources/application.properties`:**
+**3. Configure database connection in `src/main/resources/application.yaml`:**
 ```yaml
 spring:
   mongodb:
