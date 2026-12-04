@@ -89,6 +89,10 @@ server.port=8080
 
 Endpoint validation must be conducted using standard REST clients (`curl`, Postman, or HTTPie). Ensure HTTP headers specify `Content-Type: application/json` during write transmissions (`POST`, `PUT`, `PATCH`), and inspect persisted documents via MongoDB Compass or `mongosh`.
 
+View and import the pre-configured Postman collection:
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/34588088/2sBYPwZY5E)
+
 ---
 
 **Lead Architect:** Shamodha Sahan | Enterprise Cloud Architecture
