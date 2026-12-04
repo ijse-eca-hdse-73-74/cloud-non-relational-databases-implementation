@@ -61,11 +61,7 @@ Spring Data REST automatically exposes the `Customer` MongoDB repository as HAL/
 
 **1. Start a local MongoDB instance (via Docker):**
 ```bash
-docker run -d \
-  --name mongo-eca \
-  -e MONGO_INITDB_DATABASE=eca_db \
-  -p 27017:27017 \
-  mongo:8.0
+docker run -d --name mongo -p 27017:27017 mongo:latest
 ```
 
 **2. Clone and resolve dependencies:**
