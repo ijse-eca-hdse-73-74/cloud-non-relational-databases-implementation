@@ -72,10 +72,15 @@ cd cloud-non-relational-databases-implementation
 ```
 
 **3. Configure database connection in `src/main/resources/application.properties`:**
-```properties
-spring.data.mongodb.uri=mongodb://localhost:27017/eca_db
-spring.data.rest.base-path=/api/v1
-server.port=8080
+```yaml
+spring:
+  mongodb:
+    host: localhost
+    port: 27017
+    database: eca_db
+#    username: <your-username>
+#    password: <your-password>
+    authentication-database: admin
 ```
 
 **4. Boot the embedded Tomcat server:**
