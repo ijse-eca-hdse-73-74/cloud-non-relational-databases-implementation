@@ -1,0 +1,3 @@
+spring:
+  mongodb:
+    uri: mongodb://ecatestuser:NiWZIya7DcU1vdrR@localhost:27017/eca_db?tls=true&tlsAllowInvalidHostnames=true&directConnection=true&retryWrites=false

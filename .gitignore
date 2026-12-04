@@ -34,3 +34,6 @@ build/
 
 hs_err_pid*.log
 replay_pid*.log
+
+docdb-truststore.jks
+global-bundle.pem
