@@ -1,0 +1,6 @@
+spring:
+  mongodb:
+    host: localhost
+    port: 27017
+    database: eca_db
+    authentication-database: admin

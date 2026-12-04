@@ -2,14 +2,6 @@ spring:
   application:
     name: cloud-non-relational-databases-implementation
 
-  mongodb:
-    host: localhost
-    port: 27017 
-    database: eca_db
-#    username: <your-username>
-#    password: <your-password>
-    authentication-database: admin
-
   data:
     rest:
       base-path: /api/v1

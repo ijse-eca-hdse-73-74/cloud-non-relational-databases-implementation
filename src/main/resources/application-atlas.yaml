@@ -1,0 +1,3 @@
+spring:
+  mongodb:
+    uri: mongodb+srv://eca_db_user:NiWZIya7DcU1vdrR@ecatest.uuicniv.mongodb.net/eca_db
